@@ -1,7 +1,7 @@
  
 
 
-> Open this page at [https://cocokitten2016.github.io/mewy-os-1-1-0/](https://cocokitten2016.github.io/mewy-os-1-1-0/)
+> Open this page at [https://cocokitten2016.github.io/mewy-os-1-1-0/](https://cocokitten2016.github.io/Mewy-OS-1-1-0/)
 
 ## Use as Extension
 
